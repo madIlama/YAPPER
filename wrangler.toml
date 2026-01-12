@@ -1,0 +1,9 @@
+name = "yapper"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# D1 Binding
+[[d1_databases]]
+binding = "DB"
+database_name = "yapper-db"
+database_id = "REPLACE_WITH_YOUR_ID" # Get this from CF Dashboard
